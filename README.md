@@ -12,7 +12,7 @@ SALVANA, ZHANTER
 
 PHP + MySQL educational field guide: 20 medicinal plants with Mindanao records, six tables, admin dashboard.
 
-## Install on XAMPP 
+## How to use and Install on XAMPP 
 1. Extract so the folder is `C:\xampp\htdocs\herbadex-mindanao` (macOS: `/Applications/XAMPP/htdocs/`).
 2. In the XAMPP Control Panel start **Apache** and **MySQL**.
 3. Open <http://localhost/phpmyadmin → **Import** → choose `database/herbadex.sql` → **Import**.
