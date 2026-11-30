@@ -1,7 +1,7 @@
 # HerbaDex Mindanao
 *Discovering the Healing Heritage of Mindanao.*
 
-GROUP 1: TORAKS | BSIT 2D
+GROUP 1: TORAKS
 ARABEJO III, PEDRO B.
 BAUTISTA, NEO JAMES M.
 JUNTILLA, REZAN
@@ -9,6 +9,8 @@ LAWAS, MCLINDY YVES M.
 LIMOCON, TRACY JAMES
 QUIBLAT, PAT LOUISE
 SALVANA, ZHANTER
+
+BSIT 2D
 
 PHP + MySQL educational field guide: 20 medicinal plants with Mindanao records, six tables, admin dashboard.
 
