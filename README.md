@@ -1,7 +1,7 @@
 # HerbaDex Mindanao
 *Discovering the Healing Heritage of Mindanao.*
 
-GROUP 1: TORAKS
+GROUP 1: TORAKS | BSIT 2D
 ARABEJO III, PEDRO B.
 BAUTISTA, NEO JAMES M.
 JUNTILLA, REZAN
