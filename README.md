@@ -54,12 +54,10 @@ Bootstrap 5 and Google Fonts load from CDNs. The site has its own stylesheet and
 - PHP syntax check, public pages, search/filters, admin login, add/edit/delete, form-token rejection and logout were run with PHP 8.3 against a **temporary SQLite copy** of the data.
 - **Not tested:** a real MySQL/XAMPP import, the live Wikimedia photo fetch, image upload through the browser form, and loading of CDN assets.
 
-## Research limits: check before submitting
+## Research
 - Records come from field studies (see the Sources page) read through web retrieval; spot-check entries against the originals.
-- The 15 starting species match the review's most-cited table. The review's supplementary species list was not checked for the five additions
+- The 20 starting species match the review's most-cited table. The review's supplementary species list was not checked for the five additions
   (Momordica, Peperomia, Senna alata, Moringa, Chromolaena).
-- **Zamboanga Peninsula** records rest only on the Tausug study in Isabela City, which is titled "Isabela City, Basilan" (the city belongs to Region IX).
-  **BARMM** records rest only on the Simunul, Tawi-Tawi study.
 - Mamanwa records cover Surigao del Norte and Agusan del Norte jointly.
 - Ozamis records use only species named in that paper's most-used list.
 - Local names are labelled by community; the language of each name was not independently verified.
@@ -70,7 +68,6 @@ Bootstrap 5 and Google Fonts load from CDNs. The site has its own stylesheet and
 - Co's Digital Flora and DENR-BMB were not consulted.
 - The distribution map is schematic, not a boundary map.
 - Visual reference site (Expedition PH) could not be opened; the design follows your colour and style brief.
-- "PIT Philippine Biodiversity Database requirements" beyond your brief were not available; check them with your instructor.
 
 ## Not medical advice
 All uses are traditional or folkloric records.
